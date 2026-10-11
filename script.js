@@ -118,7 +118,7 @@ const chips = (arr) => `<div class="chips">${(arr || []).map(x => `<span class="
 const status = (s) => `<span class="status ${esc(s)}">${esc(STATUS[s] || s)}</span>`;
  
 const PAGES = [
-  ["home", "Home"], ["apps", "Apps"], ["clients", "Clients"], ["about", "About"], ["contact", "Contact"]
+  ["home", "Home"], ["apps", "Apps"], ["clients", "Clients"], ["about", "About"], ["contact", "Contact"], ["privacy", "Privacy"]
 ];
  
 function appCard(a) {
@@ -242,6 +242,101 @@ const views = {
       <section class="services" style="margin-top:-40px">${ab.services.map(x => `<div class="service"><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join("")}</section>`;
   },
  
+  privacy() {
+    return `
+      <section class="section-head">
+        <span class="eyebrow">Legal</span>
+        <h1>Privacy Policy</h1>
+        <p class="lede">Effective date: 01/10/2026 · Last updated: 11/10/2026</p>
+      </section>
+      <section class="policy-card">
+        <div class="policy-contents">
+          <h2>1. Who we are</h2>
+          <p>Purple Goose Studios is a business partnership based in the United Kingdom. We develop and publish mobile applications and related digital services.</p>
+          <p>This Privacy Policy explains how we collect, use, store, share and protect personal information when you use an application published by Purple Goose Studios (“our apps”). This policy applies to our apps unless a particular app provides a separate or supplementary privacy notice.</p>
+          <p>Contact: <a href="mailto:${esc(SITE.studio.email)}">${esc(SITE.studio.email)}</a><br>Telephone: 07484853753</p>
+
+          <h2>2. Information we may collect</h2>
+          <p>The information collected depends on the app you use and the features you choose to access. Depending on the app, this may include:</p>
+          <ul>
+            <li>Information you provide, such as your name, email address, username, messages, feedback or other information you submit.</li>
+            <li>Account information, such as login details and account preferences, where an app offers accounts.</li>
+            <li>App activity and diagnostics, such as app interactions, crash reports, performance information and technical error logs.</li>
+            <li>Device and technical information, such as device type, operating system, app version, language settings, IP address and identifiers used for security or analytics.</li>
+            <li>Purchases and subscriptions, including subscription status and purchase information processed by the relevant app store or payment provider.</li>
+            <li>Permissions-based information such as photos, camera, microphone, location or files, only where the relevant app offers a feature that needs this access and you grant permission.</li>
+            <li>Support communications you provide when contacting us for assistance.</li>
+          </ul>
+          <p>We do not necessarily collect every category listed above. The information collected will depend on the app’s actual features, settings and integrated services. Please do not submit sensitive personal information through an app unless the relevant feature specifically requests it and explains why it is needed.</p>
+
+          <h2>3. How we use information</h2>
+          <p>Where applicable, we use personal information to:</p>
+          <ul>
+            <li>provide and operate our apps and their features;</li>
+            <li>create and manage user accounts;</li>
+            <li>save preferences and user-generated content;</li>
+            <li>process or verify purchases and subscriptions;</li>
+            <li>respond to questions, feedback and support requests;</li>
+            <li>diagnose errors, maintain security and improve app performance;</li>
+            <li>understand how our apps are used, where analytics are enabled;</li>
+            <li>prevent fraud, misuse and other harmful activity;</li>
+            <li>comply with applicable legal obligations; and</li>
+            <li>provide advertising or personalised content, where an app includes these features and the relevant legal requirements are met.</li>
+          </ul>
+          <p>We will not use personal information for purposes that are incompatible with the purposes explained to you.</p>
+
+          <h2>4. Legal basis for processing</h2>
+          <p>Where UK data protection law requires a lawful basis, we may process personal information on one or more of the following grounds:</p>
+          <ul>
+            <li>Contract: where processing is necessary to provide a service you request.</li>
+            <li>Legitimate interests: where we have a legitimate business or security purpose that does not override your rights.</li>
+            <li>Consent: where you have given consent, such as for certain optional analytics, advertising or device permissions.</li>
+            <li>Legal obligation: where processing is necessary to comply with the law.</li>
+          </ul>
+          <p>Where we rely on consent, you can withdraw it at any time. Withdrawal does not affect processing that took place before consent was withdrawn.</p>
+
+          <h2>5. Sharing information with third parties</h2>
+          <p>We may share information with third parties where necessary to operate an app or provide a requested feature. Depending on the app, these may include hosting, cloud storage and database providers; authentication and account-management services; analytics and crash-reporting providers; advertising networks and attribution providers; payment, billing and subscription providers; customer-support tools; Apple, Google and other relevant app distribution platforms; and professional advisers, regulators, law enforcement or other parties where legally required.</p>
+          <p>Third-party providers may process information under their own privacy policies and contractual arrangements. We will take appropriate steps to ensure that personal information is handled lawfully. We do not authorise third parties to use personal information we provide to them for purposes outside the agreed service, unless otherwise disclosed or permitted by law.</p>
+
+          <h2>6. Advertising and analytics</h2>
+          <p>Some apps may use analytics tools to understand app performance and usage. Some may also display advertisements or use advertising measurement services. Where these features are present, the relevant providers may collect technical information, device identifiers, app activity or other information described in their own privacy notices. Where required by law or app-store rules, we will request consent or provide appropriate controls before enabling relevant tracking or data collection.</p>
+
+          <h2>7. Data storage and international transfers</h2>
+          <p>Personal information may be stored on our systems or on systems operated by our service providers. Depending on the services used, information may be processed in the United Kingdom or other countries. Where personal information is transferred internationally, we will use appropriate safeguards where required by applicable data protection law. We take reasonable technical and organisational measures to protect information against unauthorised access, loss, misuse, alteration or disclosure. However, no electronic storage or transmission method can be guaranteed to be completely secure.</p>
+
+          <h2>8. How long we keep information</h2>
+          <p>We retain personal information only for as long as reasonably necessary for the purposes described in this policy, including providing the app, maintaining security, resolving disputes and meeting legal obligations. Retention periods depend on the type of information and the app. When information is no longer required, we will delete it or anonymise it where appropriate, subject to any legal retention requirements. Some information may remain temporarily in secure backups before being removed through normal deletion processes.</p>
+
+          <h2>9. Your privacy rights</h2>
+          <p>Depending on your circumstances and applicable law, you may have the right to:</p>
+          <ul>
+            <li>request access to your personal information;</li>
+            <li>request correction of inaccurate information;</li>
+            <li>request deletion of your personal information;</li>
+            <li>request restriction of certain processing;</li>
+            <li>object to processing based on legitimate interests;</li>
+            <li>request a copy of certain information in a portable format;</li>
+            <li>withdraw consent where processing relies on consent; and</li>
+            <li>complain to the relevant data protection authority.</li>
+          </ul>
+          <p>To exercise a right, contact us using the details in Section 1. We may need to verify your identity before responding.</p>
+
+          <h2>10. Account and data deletion</h2>
+          <p>If an app allows you to create an account, you can request account deletion through any deletion feature provided within that app or by contacting us at <a href="mailto:${esc(SITE.studio.email)}">${esc(SITE.studio.email)}</a>. When an account is deleted, we will delete or anonymise associated personal information within a reasonable period, unless we are legally required or otherwise permitted to retain particular information. Deleting an account may not automatically cancel a subscription purchased through Apple or Google. You may need to cancel that subscription separately through the relevant app store. If an app does not offer accounts, this section applies only to any personal information that can otherwise be identified and deleted.</p>
+
+          <h2>11. Children’s privacy</h2>
+          <p>Our apps are not intended for children unless the relevant app listing and features expressly state otherwise. We do not knowingly collect personal information from children in circumstances where such collection is prohibited or where the required permissions or consent have not been obtained. If you believe a child has provided personal information inappropriately, contact us at <a href="mailto:${esc(SITE.studio.email)}">${esc(SITE.studio.email)}</a>. We will investigate and take appropriate steps where necessary. Apps intended for children or families may require additional privacy protections and a separate review of applicable laws and app-store requirements.</p>
+
+          <h2>12. Links and third-party services</h2>
+          <p>An app may contain links to websites or services operated by other organisations. We are not responsible for the privacy practices of those third parties. Please review their privacy policies before providing information to them.</p>
+
+          <h2>13. Changes to this policy</h2>
+          <p>We may update this Privacy Policy to reflect changes to our apps, services, legal requirements or data-handling practices. We will publish the updated policy and revise the “Last updated” date. Where required, we will provide additional notice or obtain consent before making material changes.</p>
+        </div>
+      </section>`;
+  },
+
   contact() {
     const s = SITE.studio;
     const form = s.formEndpoint ? `
@@ -285,6 +380,7 @@ function render() {
   else { page = "home"; html = views.home(); }
   $("#app").innerHTML = `<div class="view">${html}</div>`;
   document.querySelectorAll("#nav a").forEach(a => a.setAttribute("aria-current", a.dataset.page === page ? "page" : "false"));
+  document.title = page === "privacy" ? `${SITE.studio.name} · Privacy Policy` : SITE.studio.name;
   window.scrollTo(0, 0);
   wire();
 }
@@ -316,7 +412,7 @@ $("#brandName").textContent = SITE.studio.name;
 $("#brandMark").textContent = SITE.studio.name[0];
 $("#nav").innerHTML = PAGES.map(([id, label]) => `<a href="#${id}" data-page="${id}">${label}</a>`).join("");
 $("#footLeft").textContent = `© ${SITE.studio.year} ${SITE.studio.name}`;
-$("#footRight").textContent = SITE.studio.email;
+$("#footRight").innerHTML = `<a href="#privacy">Privacy Policy</a> · <a href="mailto:${esc(SITE.studio.email)}">${esc(SITE.studio.email)}</a>`;
 document.title = SITE.studio.name;
 addEventListener("hashchange", render);
 render();
