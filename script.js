@@ -254,7 +254,7 @@ const views = {
           <h2>1. Who we are</h2>
           <p>Purple Goose Studios is a business partnership based in the United Kingdom. We develop and publish mobile applications and related digital services.</p>
           <p>This Privacy Policy explains how we collect, use, store, share and protect personal information when you use an application published by Purple Goose Studios (“our apps”). This policy applies to our apps unless a particular app provides a separate or supplementary privacy notice.</p>
-          <p>Contact: <a href="mailto:${esc(SITE.studio.email)}">${esc(SITE.studio.email)}</a><br>Telephone: 07484853753</p>
+          <p>Contact: <a href="mailto:${esc(SITE.studio.email)}">${esc(SITE.studio.email)}</a></p>
 
           <h2>2. Information we may collect</h2>
           <p>The information collected depends on the app you use and the features you choose to access. Depending on the app, this may include:</p>
